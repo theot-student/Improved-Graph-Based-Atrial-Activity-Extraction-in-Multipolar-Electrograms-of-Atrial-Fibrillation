@@ -13,4 +13,4 @@ In addition, main.py runs all four algorithms on the data from [1], and a Monte 
 This code is distributed under the MIT License (see the LICENSE file for the full text). Each source file also carries an SPDX identifier (# SPDX-License-Identifier: MIT) in its header.
 If you use this code in your research, please cite the article and/or the archived version of this repository.
 ## Reference
-[1] M. Sun, E. Isufi, N. M. de Groot, and R. C. Hendriks, "Graph-Time Spectral Analysis for Atrial Fibrillation", Biomedical Signal Processing and Control, 2020.
+[1] M. Sun, E. Isufi, N. M. de Groot, and R. C. Hendriks, "Graph-Time Spectral Analysis for Atrial Fibrillation", _Biomedical Signal Processing and Control_, 2020.
